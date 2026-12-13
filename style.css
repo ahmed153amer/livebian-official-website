@@ -13,6 +13,20 @@ body{
     color: #302222;
     margin: 0;
 }
+a{
+    color: #8d2930;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+    transition: color 150ms ease, background-color 150ms ease;
+}
+a:hover{
+    color: #b8323b;
+}
+a:focus-visible{
+    outline: 3px solid #8d2930;
+    outline-offset: 3px;
+    border-radius: 2px;
+}
 header{
     background-color: #fa5555;
     color: #fff8f6;
@@ -44,7 +58,7 @@ header{
     object-fit: contain;
 }
 .title h2{
-    margin: 0;
+    margin: 10px;
     color: #fff8f6;
     font-size: 1.8rem;
     font-weight: 700;
@@ -107,6 +121,14 @@ main{
     padding: 0;
     text-align: left;
 }
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+    margin: 14px;
+}
 main h1{
     margin: 0 0 20px;
     color: #8d2930;
@@ -144,11 +166,6 @@ main > p{
 .download-button:focus-visible{
     outline: 3px solid #8d2930;
     outline-offset: 3px;
-}
-.home-content a{
-    color: #8d2930;
-    font-weight: 700;
-    text-underline-offset: 3px;
 }
 .about-content section{
     margin-top: 24px;
